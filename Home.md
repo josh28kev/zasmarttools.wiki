@@ -15,4 +15,9 @@ Análisis de memoria consumida
 ## Plataforma técnica
 Android Studio.
 Java.
-Disponible para Android 4.0 o superior
+Disponible para Android 4.0 o superior.
+
+## Desarrolladores
+Kevin Morales Marín
+José Pablo Zamora Rodríguez
+José Pablo Solano Morgan
