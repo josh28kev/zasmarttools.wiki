@@ -17,6 +17,10 @@ Android Studio.
 Java.
 Disponible para Android 4.0 o superior.
 
+## Tutorial
+
+Video disponible en https://youtu.be/UgjPA31yz0U .
+
 ## Desarrolladores
 Kevin Morales Marín
 José Pablo Zamora Rodríguez
