@@ -7,13 +7,13 @@ Sugerir al usuario el reducir el brillo en la pantalla cuando sea necesario.
 Analizar el tamaño de las aplicaciones instaladas, los datos consumidos y los datos en caché para generar gráficos de consumo de almacenamiento
 
 ## Funciones
-Mostrar el envío y recepción de datos de aplicaciones.
+Mostrar el envío y recepción de datos de aplicaciones.<br/>
 Registrar el uso de memoria de cada aplicación instalada en el dispositivo.
 Detección de luz natural y brillo del dispositivo.
 Análisis de memoria consumida
 
 ## Plataforma técnica
-Android Studio.`br`
+Android Studio.
 Java.
 Disponible para Android 4.0 o superior.
 
