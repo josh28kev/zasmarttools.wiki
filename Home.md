@@ -13,7 +13,7 @@ Detección de luz natural y brillo del dispositivo.
 Análisis de memoria consumida
 
 ## Plataforma técnica
-Android Studio.
+Android Studio.`br`
 Java.
 Disponible para Android 4.0 o superior.
 
