@@ -8,20 +8,20 @@ Analizar el tamaño de las aplicaciones instaladas, los datos consumidos y los d
 
 ## Funciones
 Mostrar el envío y recepción de datos de aplicaciones.<br/>
-Registrar el uso de memoria de cada aplicación instalada en el dispositivo.
-Detección de luz natural y brillo del dispositivo.
-Análisis de memoria consumida
+Registrar el uso de memoria de cada aplicación instalada en el dispositivo.<br/>
+Detección de luz natural y brillo del dispositivo.<br/>
+Análisis de memoria consumida.<br/>
 
 ## Plataforma técnica
-Android Studio.
-Java.
-Disponible para Android 4.0 o superior.
+Android Studio.<br/>
+Java.<br/>
+Disponible para Android 4.0 o superior.<br/>
 
 ## Tutorial
 
 Video disponible en https://youtu.be/UgjPA31yz0U .
 
 ## Desarrolladores
-Kevin Morales Marín
-José Pablo Zamora Rodríguez
+Kevin Morales Marín<br/>
+José Pablo Zamora Rodríguez<br/>
 José Pablo Solano Morgan
